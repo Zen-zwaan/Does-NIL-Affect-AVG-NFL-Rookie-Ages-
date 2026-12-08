@@ -18,4 +18,4 @@ Draft round: rounds 2-7 got older most of all in round 6. First round picks went
 Positions: all 8 position groups are older after NIL. QBs changed most and DBs runner up. RBs changed least
 Limits: this is a before-and-after comparison so it cannot fully prove that NIL alone caused the rise. The transfer portal and COVID eligibility changed college football at about the same time and there are only five post-NIL draft classes so far.
 
-How to produce: 
+How to produce: The first step would be to make a copy of the repo, Next install all the python packages. Step three would be to get a free API key from CFBD (collegefootballdata.com). Than you can run the notebooks with your own key! Notebooks 1 and three call on the API so those take a few minutes to run for the first time. 
